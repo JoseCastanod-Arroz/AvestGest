@@ -27,6 +27,14 @@ public class PnlMenuPrincipal extends javax.swing.JPanel {
         return btnVentas;
     }
 
+    public JButton getBtnUsuarios() {
+        return btnUsuarios;
+    }
+
+    public JButton getBtnReservas() {
+        return btnReservas;
+    }
+
     public JLabel getLblTitulo() {
         return lblTitulo;
     }
@@ -38,6 +46,8 @@ public class PnlMenuPrincipal extends javax.swing.JPanel {
         lblTitulo = new javax.swing.JLabel();
         btnInventario = new javax.swing.JButton();
         btnVentas = new javax.swing.JButton();
+        btnReservas = new javax.swing.JButton();
+        btnUsuarios = new javax.swing.JButton();
 
         lblTitulo.setFont(new java.awt.Font("sansserif", 0, 22)); // NOI18N
         lblTitulo.setText("Seleccione un modulo");
@@ -48,6 +58,12 @@ public class PnlMenuPrincipal extends javax.swing.JPanel {
         btnVentas.setFont(new java.awt.Font("sansserif", 0, 20)); // NOI18N
         btnVentas.setText("Gestion de Ventas");
 
+        btnReservas.setFont(new java.awt.Font("sansserif", 0, 20)); // NOI18N
+        btnReservas.setText("Gestion de Reservas");
+
+        btnUsuarios.setFont(new java.awt.Font("sansserif", 0, 20)); // NOI18N
+        btnUsuarios.setText("Gestion de Usuarios");
+
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(this);
         this.setLayout(layout);
         layout.setHorizontalGroup(
@@ -57,6 +73,8 @@ public class PnlMenuPrincipal extends javax.swing.JPanel {
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addComponent(btnInventario, javax.swing.GroupLayout.DEFAULT_SIZE, 380, Short.MAX_VALUE)
                     .addComponent(btnVentas, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(btnReservas, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(btnUsuarios, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                     .addGroup(layout.createSequentialGroup()
                         .addComponent(lblTitulo)
                         .addGap(0, 0, Short.MAX_VALUE)))
@@ -71,12 +89,18 @@ public class PnlMenuPrincipal extends javax.swing.JPanel {
                 .addComponent(btnInventario, javax.swing.GroupLayout.PREFERRED_SIZE, 50, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(22, 22, 22)
                 .addComponent(btnVentas, javax.swing.GroupLayout.PREFERRED_SIZE, 50, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(250, Short.MAX_VALUE))
+                .addGap(22, 22, 22)
+                .addComponent(btnReservas, javax.swing.GroupLayout.PREFERRED_SIZE, 50, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(22, 22, 22)
+                .addComponent(btnUsuarios, javax.swing.GroupLayout.PREFERRED_SIZE, 50, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(180, Short.MAX_VALUE))
         );
     }// </editor-fold>//GEN-END:initComponents
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JButton btnInventario;
+    private javax.swing.JButton btnReservas;
+    private javax.swing.JButton btnUsuarios;
     private javax.swing.JButton btnVentas;
     private javax.swing.JLabel lblTitulo;
     // End of variables declaration//GEN-END:variables

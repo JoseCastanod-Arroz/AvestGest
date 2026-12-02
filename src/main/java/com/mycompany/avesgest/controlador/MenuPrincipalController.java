@@ -49,6 +49,16 @@ public class MenuPrincipalController {
 
         pnlMenu.getBtnInventario().addActionListener(e -> abrirInventario());
         pnlMenu.getBtnVentas().addActionListener(e -> abrirVentas());
+        pnlMenu.getBtnReservas().addActionListener(e -> abrirReservas());
+        pnlMenu.getBtnUsuarios().addActionListener(e -> abrirGestionUsuarios());
+
+        // La gestion de usuarios es exclusiva del administrador: el acceso solo
+        // se habilita cuando el rol de la sesion es "Administrador".
+        pnlMenu.getBtnUsuarios().setVisible(esAdministrador());
+    }
+
+    private boolean esAdministrador() {
+        return "Administrador".equalsIgnoreCase(rolUsuario);
     }
 
     private void mostrarPanel(JPanel panel) {
@@ -71,5 +81,19 @@ public class MenuPrincipalController {
      */
     private void abrirVentas() {
         new VentasController(usuarioActivo, rolUsuario);
+    }
+
+    /**
+     * Abre la gestion de reservas ecoturisticas en su propia ventana.
+     */
+    private void abrirReservas() {
+        new ReservasController(usuarioActivo, rolUsuario);
+    }
+
+    /**
+     * Abre el modulo de gestion de usuarios en su propia ventana.
+     */
+    private void abrirGestionUsuarios() {
+        new GestionUsuariosController(usuarioActivo, rolUsuario);
     }
 }
